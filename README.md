@@ -68,7 +68,8 @@ java ECommerceManagementSystem
    - Quantity  
 
 4. Admin can:
-   - Add new products  
+   - Add new products
+   - Manage products  
    - Remove existing products  
 
 5. Orders are tracked using the `Order` and `Customer` classes.  
@@ -81,7 +82,6 @@ java ECommerceManagementSystem
 - User authentication and login system  
 - Order history tracking per customer  
 - Advanced GUI features (sorting, search, filtering)  
-- Payment simulation  
 
 ---
 
